@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel = "stylesheet" href="style.css">
+</head>
+<body>
+  <div id="container">
+  <h1>💲 Expense Tracker</h1>
+  
+  <form id="login">
+    <input type="text"  id="id1"placeholder="Enter description"><br><br>
+    <input type="number" id="id2" placeholder="Enter money (+ for income, - for spent)"><br><br><br>
+    <button id="btn" type="submit">Add amount</button><br><br>
+  </form>
+  <button id="resetbutton" onclick="reset()">Reset</button>
+ <canvas id="chart"></canvas>
+  </div>
+  <div id="list" class="items">
+    <ul></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
